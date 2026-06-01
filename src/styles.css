@@ -1,0 +1,154 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-cream: var(--cream);
+  --color-terracotta: var(--terracotta);
+  --color-terracotta-soft: var(--terracotta-soft);
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-inter: "Inter", system-ui, sans-serif;
+  --font-playfair: "Playfair Display", Georgia, serif;
+  --font-poppins: "Poppins", system-ui, sans-serif;
+  --font-montserrat: "Montserrat", system-ui, sans-serif;
+  --font-roboto: "Roboto", system-ui, sans-serif;
+  --font-open-sans: "Open Sans", system-ui, sans-serif;
+  --font-lora: "Lora", Georgia, serif;
+  --font-merriweather: "Merriweather", Georgia, serif;
+  --font-raleway: "Raleway", system-ui, sans-serif;
+  --font-nunito: "Nunito", system-ui, sans-serif;
+  --font-work-sans: "Work Sans", system-ui, sans-serif;
+  --font-dm-sans: "DM Sans", system-ui, sans-serif;
+  --font-outfit: "Outfit", system-ui, sans-serif;
+  --font-manrope: "Manrope", system-ui, sans-serif;
+  --font-space-grotesk: "Space Grotesk", system-ui, sans-serif;
+  --font-jakarta: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sora: "Sora", system-ui, sans-serif;
+  --font-figtree: "Figtree", system-ui, sans-serif;
+  --font-cormorant: "Cormorant Garamond", Georgia, serif;
+  --font-libre-baskerville: "Libre Baskerville", Georgia, serif;
+  --font-archivo: "Archivo", system-ui, sans-serif;
+  --font-bebas: "Bebas Neue", system-ui, sans-serif;
+  --font-oswald: "Oswald", system-ui, sans-serif;
+  --font-karla: "Karla", system-ui, sans-serif;
+  --font-quicksand: "Quicksand", system-ui, sans-serif;
+  --font-rubik: "Rubik", system-ui, sans-serif;
+  --font-mulish: "Mulish", system-ui, sans-serif;
+  --font-urbanist: "Urbanist", system-ui, sans-serif;
+  --font-epilogue: "Epilogue", system-ui, sans-serif;
+  --font-syne: "Syne", system-ui, sans-serif;
+  --font-instrument-serif: "Instrument Serif", Georgia, serif;
+  --font-dm-serif: "DM Serif Display", Georgia, serif;
+  --font-abril: "Abril Fatface", Georgia, serif;
+  --font-bricolage: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-crimson: "Crimson Pro", Georgia, serif;
+  --font-eb-garamond: "EB Garamond", Georgia, serif;
+  --font-fraunces: "Fraunces", Georgia, serif;
+  --font-geist: "Geist", system-ui, sans-serif;
+  --font-ibm-plex: "IBM Plex Sans", system-ui, sans-serif;
+  --font-jetbrains: "JetBrains Mono", monospace;
+  --font-space-mono: "Space Mono", monospace;
+}
+
+:root {
+  --radius: 0.75rem;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+
+  --background: oklch(0.96 0.012 75);
+  --foreground: oklch(0.22 0.02 40);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.22 0.02 40);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.22 0.02 40);
+
+  --primary: oklch(0.617 0.094 40);
+  --primary-foreground: oklch(0.99 0.01 80);
+
+  --secondary: oklch(0.95 0.02 70);
+  --secondary-foreground: oklch(0.22 0.02 40);
+  --muted: oklch(0.95 0.015 75);
+  --muted-foreground: oklch(0.45 0.02 40);
+  --accent: oklch(0.92 0.05 50);
+  --accent-foreground: oklch(0.22 0.02 40);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.99 0.01 80);
+  --border: oklch(0.9 0.02 70);
+  --input: oklch(0.9 0.02 70);
+  --ring: oklch(0.66 0.13 40);
+
+  --cream: oklch(0.96 0.02 80);
+  --terracotta: oklch(0.66 0.13 40);
+  --terracotta-soft: oklch(0.88 0.06 45);
+
+  --gradient-warm: linear-gradient(180deg, oklch(0.978 0.012 80) 0%, oklch(0.95 0.025 65) 100%);
+  --gradient-hero: radial-gradient(ellipse at top right, oklch(0.92 0.05 50 / 0.6), transparent 60%),
+                   linear-gradient(180deg, oklch(0.97 0.015 75) 0%, oklch(0.94 0.03 60) 100%);
+  --shadow-soft: 0 10px 40px -15px oklch(0.4 0.05 40 / 0.15);
+  --shadow-card: 0 20px 60px -20px oklch(0.4 0.05 40 / 0.2);
+}
+
+@layer base {
+  * { border-color: var(--color-border); }
+  html { scroll-behavior: smooth; }
+  html, body {
+    overflow-x: hidden;
+    max-width: 100%;
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-body);
+    font-feature-settings: "ss01", "cv11";
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+  }
+}
+
+@layer utilities {
+  .bg-gradient-hero { background: var(--gradient-hero); }
+  .bg-gradient-warm { background: var(--gradient-warm); }
+  .shadow-soft { box-shadow: var(--shadow-soft); }
+  .shadow-card { box-shadow: var(--shadow-card); }
+  .text-highlight {
+    background: #F6EBE5;
+    padding: 0 0.3em 0.05em;
+    border-radius: 0.3em;
+    color: var(--terracotta);
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+}
